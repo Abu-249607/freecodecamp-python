@@ -19,3 +19,4 @@ Exercises and mini-projects from freeCodeCamp's Python certification, one folder
 - [`kitchen-inventory-tracker/`](kitchen-inventory-tracker/) — variable scope, parameter shadowing, return values
 - [`pin-extractor/`](pin-extractor/) — nested loops, `enumerate()`, string splitting, processing a list of inputs
 - [`number-pattern-generator/`](number-pattern-generator/) — `for` loops with `range()`, `join()`, input validation
+- [`medical-data-validator/`](medical-data-validator/) — `isinstance()`, regular expressions (`re.fullmatch`), dictionary key checks, `**` unpacking, list comprehensions
