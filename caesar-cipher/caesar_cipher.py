@@ -1,6 +1,6 @@
 def caesar(text, shift, encrypt=True):
 
-    if not isinstance(shift, int):
+    if not isinstance(shift, int) or isinstance(shift, bool):
         return 'Shift must be an integer value.'
 
     if shift < 1 or shift > 25:
@@ -9,16 +9,15 @@ def caesar(text, shift, encrypt=True):
     alphabet = 'abcdefghijklmnopqrstuvwxyz'
 
     if not encrypt:
-        shift = - shift
-
+        shift = -shift
+    
     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
     translation_table = str.maketrans(alphabet + alphabet.upper(), shifted_alphabet + shifted_alphabet.upper())
-    encrypted_text = text.translate(translation_table)
-    return encrypted_text
+    return text.translate(translation_table)
 
 def encrypt(text, shift):
     return caesar(text, shift)
-
+    
 def decrypt(text, shift):
     return caesar(text, shift, encrypt=False)
 
