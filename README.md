@@ -23,3 +23,4 @@ Exercises and mini-projects from freeCodeCamp's Python certification, one folder
 - [`python-photo-gallery/`](python-photo-gallery/) — string concatenation and repetition, escape sequences, ASCII art
 - [`employee-profile-validator/`](employee-profile-validator/) — string methods (`find`, `strip`, `title`, `replace`, `split`, `join`, `startswith`, `count`), slicing, f-strings
 - [`concert-program-planner/`](concert-program-planner/) — list methods (`append`, `insert`, `extend`, `remove`, `pop`), slicing, unpacking with `*`, list references
+- [`version-checker/`](version-checker/) — tuples and tuple comparison, `sorted()`, unpacking, default arguments, multiple return values
