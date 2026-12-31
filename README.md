@@ -24,3 +24,4 @@ Exercises and mini-projects from freeCodeCamp's Python certification, one folder
 - [`employee-profile-validator/`](employee-profile-validator/) — string methods (`find`, `strip`, `title`, `replace`, `split`, `join`, `startswith`, `count`), slicing, f-strings
 - [`concert-program-planner/`](concert-program-planner/) — list methods (`append`, `insert`, `extend`, `remove`, `pop`), slicing, unpacking with `*`, list references
 - [`version-checker/`](version-checker/) — tuples and tuple comparison, `sorted()`, unpacking, default arguments, multiple return values
+- [`elevator-simulator/`](elevator-simulator/) — `while` loops, `break`, `continue`, `while`-`else`, list as a queue with `pop(0)`
